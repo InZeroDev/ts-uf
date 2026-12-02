@@ -1,7 +1,7 @@
-import type { Valid } from "@inzero/ts-ut/other";
 import type { Dict, GetDeep, KeysDeep, Known, SetDeep, SuggestKey } from "@inzero/ts-ut/dict";
-import { isNotObject } from "./validation";
+import type { Valid } from "@inzero/ts-ut/other";
 import type { IsKnownDict, IsKnownKey } from "./_internal";
+import { isNotObject } from "./validation";
 
 /**
  * @settingsDoc

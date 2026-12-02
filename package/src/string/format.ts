@@ -1,7 +1,5 @@
-import { isOdd } from "../math/validation";
-import type { Join, Stringable } from "@inzero/ts-ut/string";
-import type { Not } from "@inzero/ts-ut/other";
 import type { Dict, Prettify } from "@inzero/ts-ut/dict";
+import type { Join, Stringable } from "@inzero/ts-ut/string";
 
 type ExtractVariableData<V extends string> = V extends `${infer N}=${infer D}` ? [N, D] : [V, null];
 

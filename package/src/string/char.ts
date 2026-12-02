@@ -1,5 +1,5 @@
-import type { FirstChar, LastChar } from "@inzero/ts-ut/string";
 import type { Valid } from "@inzero/ts-ut/other";
+import type { FirstChar, LastChar } from "@inzero/ts-ut/string";
 
 /**
  * Returns the first character of a string.

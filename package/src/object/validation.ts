@@ -1,5 +1,5 @@
-import type { AreEqual, IsAny, IsUnknown } from "@inzero/ts-ut/other";
 import type { Dict } from "@inzero/ts-ut/dict";
+import type { AreEqual, IsAny, IsUnknown } from "@inzero/ts-ut/other";
 import type { _CheckT, SmartExtract } from "../_internal";
 import { isNotArray } from "../array/validation";
 

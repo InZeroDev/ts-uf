@@ -1,6 +1,6 @@
-import { hasKey } from "../object";
-import { isNumber } from "../number";
 import type { Func } from "@inzero/ts-ut/func";
+import { isNumber } from "../number";
+import { hasKey } from "../object";
 
 /* ---------------------------------- Types --------------------------------- */
 

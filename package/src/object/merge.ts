@@ -1,4 +1,4 @@
-import type { Dict, DictKey, MergeDiff, MergeSymDiff, Prettify, Valid } from "@inzero/ts-ut";
+import type { Dict, MergeDiff, MergeSymDiff, Prettify, Valid } from "@inzero/ts-ut";
 import type { IsOptionalKey } from "@inzero/ts-ut/_internal";
 import { isNotOneOf, isOneOf, isUndefined } from "../other";
 import { getKeys } from "./keys";

@@ -1,10 +1,10 @@
-import type { IsAny, IsUnknown } from "@inzero/ts-ut/other";
-import type { List, ROList } from "@inzero/ts-ut/list";
-import type { NonEmptyTuple } from "@inzero/ts-ut/tuple";
 import type { IsTuple, MatchRO } from "@inzero/ts-ut/_internal";
-import { getIndexRange, numberToIndex } from "./utils";
+import type { List, ROList } from "@inzero/ts-ut/list";
+import type { IsAny, IsUnknown } from "@inzero/ts-ut/other";
+import type { NonEmptyTuple } from "@inzero/ts-ut/tuple";
 import type { _CheckT } from "../_internal";
 import { isInRange } from "../math";
+import { getIndexRange, numberToIndex } from "./utils";
 
 type CheckT<T> = _CheckT<T, ROList>;
 

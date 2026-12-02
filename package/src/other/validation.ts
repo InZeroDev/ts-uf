@@ -1,8 +1,7 @@
-import type { ROList } from "@inzero/ts-ut/list";
-import type { SmartExtract, Valid } from "@inzero/ts-ut/other";
 import type { Dict, NonEmptyTuple } from "@inzero/ts-ut";
 import type { IsTuple, MatchRO } from "@inzero/ts-ut/_internal";
-import type { AreEqual } from "@inzero/ts-ut/other";
+import type { ROList } from "@inzero/ts-ut/list";
+import type { AreEqual, SmartExtract, Valid } from "@inzero/ts-ut/other";
 import type { _CheckT } from "../_internal";
 import { isArray, isEmptyArray, isNonEmptyArray } from "../array";
 import { isEmptyObject, isNonEmptyObject, isObject } from "../object";

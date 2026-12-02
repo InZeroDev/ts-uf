@@ -1,11 +1,11 @@
-import type { ROList } from "@inzero/ts-ut/list";
-import type { Tuple } from "@inzero/ts-ut/tuple";
-import type { Valid } from "@inzero/ts-ut/other";
-import type { Func } from "@inzero/ts-ut/func";
 import type { IsTuple } from "@inzero/ts-ut/_internal";
+import type { Func } from "@inzero/ts-ut/func";
+import type { ROList } from "@inzero/ts-ut/list";
+import type { Valid } from "@inzero/ts-ut/other";
+import type { Tuple } from "@inzero/ts-ut/tuple";
+import type { Range } from "../_internal";
 import { getRandomInteger } from "../math";
 import { isNullish } from "../other";
-import type { Range } from "../_internal";
 
 /**
  * Converts a 0-based index to a 1-based index.

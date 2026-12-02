@@ -1,8 +1,8 @@
 import type { Valid } from "@inzero/ts-ut";
 import { hasKey } from "../object";
+import { checkFlag, checkFlags } from "./_internal";
 import { regexFlag, regexFlags, type RegexFlagName } from "./constants";
 import { isValidRegexFlag } from "./validation";
-import { checkFlag, checkFlags } from "./_internal";
 
 /**
  * Escapes special regex characters so a string can be matched literally.

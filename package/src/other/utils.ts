@@ -5,9 +5,9 @@ import { isArray, isNotArray } from "../array";
 import { isFunction } from "../function";
 import { getRandomFloat, isNegative, isNonPositive } from "../math";
 import { isFloat } from "../number";
+import { getKeys, isObject } from "../object";
 import { ensureRegexFlags, regexFlag } from "../regex";
 import { isOneOf } from "./validation";
-import { getKeys, isObject } from "../object";
 
 /**
  * Maps a value to another value if it is not `undefined` or `null`.
@@ -116,7 +116,7 @@ export function weightedRandom<T>(items: ROList<T>, weights: ROList<number>): T 
 
 /**
  * Returns the length of a {@linkcode Stringable}, array or object.
- * 
+ *
  * @example
  * const strings = ["hello", "!", "foo"];
  * const lengths = strings.map(len);

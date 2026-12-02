@@ -4,22 +4,20 @@ import type {
 	HasType,
 	IsNever,
 	IsSubtype,
-	KeysOfType,
 	KeysWithType,
 	LoosePick,
 	Not,
-	PartialKey,
 	PickOptional,
 	Prettify,
 	RequiredDeep,
 	Valid,
 	Values,
 } from "@inzero/ts-ut";
-import { isUndefined } from "../other";
-import { updateValues } from "./update";
-import { mergeDifference } from "./merge";
-import { isObject } from "./validation";
 import type { IsOptionalKey } from "@inzero/ts-ut/_internal";
+import { isUndefined } from "../other";
+import { mergeDifference } from "./merge";
+import { updateValues } from "./update";
+import { isObject } from "./validation";
 
 /**
  * Merges default values into a source object, using them for missing or undefined properties.
