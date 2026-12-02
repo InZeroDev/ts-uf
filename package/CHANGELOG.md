@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0] - 2026-12-02
+
+### Changed
+
+- Simplified `ExtractContext` by removing escape handling and treating nested braces as invalid placeholder boundaries.
+- Updated `formatString` to use a simpler regex and removed backslash-based escaping support. Double braces (`{{name}}`) now preserve the outer braces while replacing the inner placeholder (`{value}`).
+
 ## [0.4.0] - 2026-11-25
 
 ### Changed
