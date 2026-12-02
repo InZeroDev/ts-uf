@@ -76,7 +76,7 @@
 		"barrel:main": "pnpm run barrel:check; pnpm run barrel:generate",
 		"build": "tsup",
 		"dev": "tsup --watch",
-		"format": "prettier --write .",
+		"format": "prettier --write . --organize-imports-mode all",
 		"lint": "tsc --noEmit; eslint src/**/*.ts",
 		"prepublish": "pnpm barrel:main; pnpm build"
 	},
@@ -86,6 +86,7 @@
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
 		"@inzero/barrel": "^0.1.0",
+		"@inzero/ppoi-lite": "^0.0.1",
 		"eslint": "^10.13.0",
 		"globals": "^17.13.0",
 		"jiti": "^2.7.0",

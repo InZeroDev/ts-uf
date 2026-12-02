@@ -1,6 +1,6 @@
 {
 	"printWidth": 100,
 	"useTabs": true,
-	"tabWidth": 2,
-	"plugins": ["prettier-plugin-packagejson"]
+	"plugins": ["prettier-plugin-packagejson", "@inzero/ppoi-lite"],
+	"organizeImportsMode": "sortAndCombine"
 }
